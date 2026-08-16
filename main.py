@@ -15,8 +15,8 @@ app.add_middleware(
 )
 
 # Supabase Credentials (Replace with your actual Supabase Project URL and Anon Key)
-SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL"
-SUPABASE_KEY = "YOUR_SUPABASE_ANON_KEY"
+SUPABASE_URL = "https://qpsmuphyouzazhasuern.supabase.co"
+SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFwc211cGh5b3V6YXpoYXN1ZXJuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODY4NTc2MDIsImV4cCI6MjEwMjQzMzYwMn0.wicSHk_cnMUx5F6JIm-bhNRJVUX3m60mtE5hgKrRohU"
 supabase: Client = create_client(SUPABASE_URL, SUPABASE_KEY)
 
 class ClassroomInput(BaseModel):
