@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Classroom Energy Optimizer</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header & Tagline -->
+        <header>
+            <h1>Smart Classroom Energy Optimizer</h1>
+            <p class="tagline">"How can this classroom use less electricity without making the students uncomfortable?"</p>
+        </header>
+
+        <!-- Dashboard Grid -->
+        <div class="dashboard-grid">
+            <!-- Left Card: Live Telemetry -->
+            <div class="card">
+                <h3>Live Classroom Status</h3>
+                <p><strong>Room Temperature:</strong> <span id="roomTemp">25.0</span>°C</p>
+                <p><strong>Active Students:</strong> <span id="studentCount">35</span></p>
+                <p><strong>AC Status:</strong> <span id="acStatus">ON</span></p>
+                <button id="simulateBtn" class="btn">Simulate Empty Room</button>
+            </div>
+
+            <!-- Right Card: Impact & Savings -->
+            <div class="card success-card">
+                <h3>Weekly Savings & Impact</h3>
+                <p><strong>Energy Saved:</strong> <span id="savingsPct">30.4%</span></p>
+                <p><strong>Estimated Money Saved:</strong> ₹<span id="moneySaved">1500</span>/month</p>
+                <p><strong>Points Earned:</strong> <span id="pointsEarned">20</span> pts</p>
+                <p><strong>Reward Tier:</strong> <span id="rewardTier">Priority Unlocked 🚀</span></p>
+            </div>
+        </div>
+
+        <!-- Automated Actions Section -->
+        <div class="card full-width">
+            <h3>Recommended System Actions</h3>
+            <ul id="actionList">
+                <li>System running at optimal baseline.</li>
+            </ul>
+        </div>
+
+        <!-- Charity & Community Feed -->
+        <div class="card charity-card">
+            <h4>Charity & Community Feed</h4>
+            <p id="charityMessage">💬 <i>"ABC Charity Foundation says: Thank you for saving energy and supporting the less privileged! &lt;3"</i></p>
+        </div>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="java.js"></script>
+</body>
+</html>
